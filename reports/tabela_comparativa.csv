@@ -1,0 +1,9 @@
+Modelo,Ponderado,Conjunto,Recall maligno,IC recall (Wilson),Precision,F1,Especificidade,ROC-AUC,PR-AUC,FN
+Regressão Logística,sim,Validação,0.969,"[0.84, 0.99]",0.861,0.912,0.906,0.996,0.994,1
+Regressão Logística,sim,Teste,1.0,"[0.89, 1.00]",0.8,0.889,0.852,0.999,0.998,0
+Random Forest,sim,Validação,0.938,"[0.80, 0.98]",0.857,0.896,0.906,0.993,0.99,2
+Random Forest,sim,Teste,1.0,"[0.89, 1.00]",0.914,0.955,0.944,1.0,1.0,0
+SVM (RBF),sim,Validação,0.969,"[0.84, 0.99]",0.861,0.912,0.906,0.996,0.994,1
+SVM (RBF),sim,Teste,1.0,"[0.89, 1.00]",0.821,0.901,0.87,1.0,1.0,0
+KNN,não (só limiar),Validação,0.938,"[0.80, 0.98]",0.909,0.923,0.943,0.978,0.971,2
+KNN,não (só limiar),Teste,0.938,"[0.80, 0.98]",1.0,0.968,1.0,0.997,0.99,2
