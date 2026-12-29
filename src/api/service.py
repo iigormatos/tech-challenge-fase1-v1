@@ -292,7 +292,3 @@ class ServicoModelo:
             fatores_shap=[ContribuicaoShap(**c) for c in contribs],
             observacoes_clinicas=observacoes_clinicas,
         )
-
-
-# Alias de compatibilidade retroativa (imports antigos de ``ModelService``).
-ModelService = ServicoModelo

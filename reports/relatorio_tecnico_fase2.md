@@ -57,7 +57,7 @@ O `Pipeline` padroniza só para LR/SVM/KNN; imputer e scaler são ajustados **so
 Implementação explícita em `src/ga/` (sem AutoML caixa-preta):
 
 ### 3.1 Codificação dos genes (`chromosome.py`)
-- `GeneSpec(name, gene_type, bounds_or_choices, log_scale)` com tipos **float/int/categorical** e validação
+- `EspecificacaoGene(nome, tipo_gene, limites_ou_escolhas, escala_log)` com tipos **float/int/categorical** e validação
   (`clip`) de limites.
 - Espaços de busca por modelo (extrapolam conservadoramente as grades da Fase 1):
   - **LR:** `C ∈ [0.001, 100]` (log).
@@ -147,12 +147,12 @@ Ambos aplicam o **limiar calibrado na validação** (especificidade ≥ 90%) e r
   disponível na conta; a troca foi apenas de `LLM_MODEL`, sem mudança de código).
 - `LLMOutput` tipado com `explanation_text`, `provider`, `model`, `prompt_tokens`, `completion_tokens`,
   `latency_ms` — integrado à observabilidade e ao endpoint `/explain`.
-- `MockClinicalLLM` determinístico para `pytest`/demos offline (interpola os dados reais do caso).
+- `LlmSimulada` determinístico para `pytest`/demos offline (interpola os dados reais do caso).
 
 ### 5.2 Contrato de entrada/saída (`schemas.py`)
-`DiagnosticExplanationRequest` carrega `case_id`, `model_name`, `predicted_probability`,
-`decision_threshold` (especificidade ≥ 0,90), `screening_alert`, `test_recall_wilson_ci`, `top_shap_features`
-e o campo opcional **`clinical_notes`** — preparação arquitetural explícita para a fusão com prontuários,
+`DadosTriagemPaciente` carrega `id_caso`, `nome_modelo`, `probabilidade_predita`,
+`limiar_decisao`, `alerta_triagem`, `ic_wilson_recall`, `fatores_shap`
+e o campo opcional **`observacoes_clinicas`** (alias retrocompatível `clinical_notes`) — preparação arquitetural explícita para a fusão com prontuários,
 anamnese e laudos em texto livre no **Módulo 3**.
 
 ### 5.3 Engenharia de prompt (`prompts.py`)
@@ -185,7 +185,7 @@ LLM **não inventou números** em nenhum dos 8 casos. A segurança assistencial 
 levemente maior por conter, em alguns casos, ressalvas mais explícitas; ainda assim, o few-shot entrega a
 estrutura exigida pelo enunciado.
 
-### 5.5 Preparação para o Módulo 3 (`clinical_notes`)
+### 5.5 Preparação para o Módulo 3 (`observacoes_clinicas`)
 Demonstração real em `reports/llm_exemplo_clinical_notes.md`: um caso com anamnese em texto livre
 ("Paciente de 54 anos, histórico familiar…, BI-RADS 4") foi fundido ao payload e a LLM gerou explicação com
 **grounding válido**. Isso comprova a ponte arquitetural para dados textuais do Módulo 3.

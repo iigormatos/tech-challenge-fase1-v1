@@ -253,7 +253,7 @@ def avaliar_llm(
     """Compara zero_shot vs few_shot e exporta tabela + figura comparativa.
 
     Usa o provedor de LLM configurado no ambiente/.env (``LLM_PROVIDER``); se
-    indisponível (sem chave/erro de rede), cai para o ``MockClinicalLLM``
+    indisponível (sem chave/erro de rede), cai para o ``LlmSimulada``
     determinístico. O intervalo entre chamadas (``LLM_EVAL_DELAY_SECONDS``) evita
     HTTP 429 nos provedores cloud gratuitos.
     """
