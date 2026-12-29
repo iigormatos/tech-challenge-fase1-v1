@@ -1,0 +1,85 @@
+# Execução local reproduzível: API (FastAPI) + JupyterLab (edição ao vivo) + Prometheus.
+#   docker compose up --build                 # sobe api + prometheus
+#   docker compose up --build jupyter         # sobe JupyterLab em http://localhost:8888
+#   docker compose run --rm api pytest        # roda os testes no container
+# API:        http://localhost:8000  (docs em /docs)
+# Jupyter:    http://localhost:8888  (token padrão: fiap)
+# Prometheus: http://localhost:9090
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tech-challenge-fase2-api:latest
+    container_name: tc2-api
+    ports:
+      - "8000:8000"
+    environment:
+      APP_MODE: api
+      # Use "mock" para demo/teste sem chave. Troque por groq|gemini|ollama|openrouter
+      # e forneça as variáveis correspondentes (ver .env.example).
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_TEMPERATURE: ${LLM_TEMPERATURE:-0.2}
+      LLM_EVAL_DELAY_SECONDS: ${LLM_EVAL_DELAY_SECONDS:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+    extra_hosts:
+      # Permite usar http://host.docker.internal:11434/v1 (Ollama no host).
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Persiste o modelo treinado e as figuras no host.
+      - ./models:/app/models
+      - ./reports:/app/reports
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tech-challenge-fase2-api:latest
+    container_name: tc2-jupyter
+    ports:
+      - "8888:8888"
+    environment:
+      APP_MODE: jupyter
+      JUPYTER_PORT: "8888"
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-fiap}
+      # Habilita conexão direta com o Google Colab Local Runtime.
+      JUPYTER_ALLOW_ORIGIN: "https://colab.research.google.com"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Monta o projeto para edição ao vivo dos notebooks e artefatos.
+      - .:/app
+    command:
+      - jupyter
+      - lab
+      - --ip=0.0.0.0
+      - --port=8888
+      - --no-browser
+      - --allow-root
+      - --ServerApp.allow_origin=https://colab.research.google.com
+      - --ServerApp.port_retries=0
+      - --IdentityProvider.token=${JUPYTER_TOKEN:-fiap}
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    container_name: tc2-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./infra/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on:
+      - api
+    restart: unless-stopped

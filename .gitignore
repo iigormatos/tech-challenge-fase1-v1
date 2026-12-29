@@ -223,3 +223,23 @@ __marimo__/
 /data/cancer-mama-deteccao/jpeg/
 /data/cancer-mama-deteccao/csv/
 /models/*.keras
+
+# Fase 2: venv Linux local e artefatos de execução de notebooks.
+.venv-linux/
+*.executado.ipynb
+
+# Cache em disco do Algoritmo Genético (não versionar).
+.cache/
+
+# Modelos binários gerados em runtime pelo startup da API / notebooks.
+# O artefato LEVE versionado é models/ag_best_params.json (hiperparâmetros do AG).
+/models/*.joblib
+/models/limiar.json
+/models/modelo_final.joblib
+
+# Figuras e tabelas do relatório DEVEM ser versionadas (GitHub mostra os gráficos).
+!reports/figures/
+!reports/figures/*.png
+!reports/*.csv
+!reports/*.json
+!reports/*.md

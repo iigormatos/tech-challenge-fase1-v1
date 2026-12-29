@@ -31,32 +31,71 @@ Dockerfile · requirements.txt
 
 Pré-requisito: o dataset já está em `data/cancer-mama-diagnostico/data.csv`.
 
-### 1. Local (VSCode / Jupyter)
+> **Ambiente da LLM (Fase 2):** copie `.env.example` para `.env` e preencha o provedor
+> (`mock`, `groq`, `gemini`, `ollama` ou `openrouter`). O `.env` **não é versionado**.
+> Sem `.env`, o sistema usa `LLM_PROVIDER=mock` (offline, determinístico).
+
+### 1. Local (venv / VS Code / JupyterLab)
 
 ```bash
 python -m venv .venv
 source .venv/Scripts/activate      # Windows (Git Bash);  Linux/Mac: source .venv/bin/activate
 pip install -r requirements.txt
-jupyter notebook notebooks/01_principal.ipynb   # ou "Run All"
-# Alternativa não-interativa:
+
+# Notebooks (abre no JupyterLab ou no VS Code)
+jupyter lab notebooks/01_principal.ipynb
+# Alternativa não-interativa (executa e salva saídas):
 jupyter nbconvert --to notebook --execute notebooks/01_principal.ipynb --output 01_principal.ipynb
+
+# API FastAPI
+uvicorn src.api.app:app --reload --port 8000     # docs em http://localhost:8000/docs
+
+# Testes
+pytest -q
 ```
 
 ### 2. Google Colab
 
-Clique no badge acima. A primeira célula clona o repositório, instala as dependências de
-`requirements.txt` e ajusta os caminhos automaticamente. Depois use **Ambiente de execução → Executar
-tudo**.
+Clique no badge acima. A célula de setup resolve `PROJECT_ROOT` automaticamente (por busca ascendente
+até o diretório que contém `src/config.py`), funcionando tanto em Colab na nuvem quanto em **Local
+Runtime**. Depois use **Ambiente de execução → Executar tudo**.
 
-### 3. Docker
+- **Colab Local Runtime (Docker):** suba o Jupyter do container em modo `colab`
+  (`APP_MODE=colab docker compose up jupyter`) e conecte o Colab a `http://localhost:8888/?token=fiap`.
+
+### 3. Docker (multi-modo: API, Jupyter e Colab)
+
+A imagem usa `PYTHONPATH=/app` e um entrypoint controlado por `APP_MODE`.
 
 ```bash
+# Modo API (padrão) — porta 8000
 docker build -t cancer-mama .
-docker run --rm -v "$PWD/reports:/app/reports" -v "$PWD/models:/app/models" cancer-mama
+docker run --rm -p 8000:8000 --env-file .env \
+  -v "$PWD/models:/app/models" -v "$PWD/reports:/app/reports" cancer-mama
+
+# Modo JupyterLab — porta 8888 (edição ao vivo dos notebooks)
+docker run --rm -p 8888:8888 -e APP_MODE=jupyter -e JUPYTER_TOKEN=fiap \
+  -v "$PWD:/app" cancer-mama
+
+# Modo Colab Local Runtime — porta 8888 com allow_origin do Colab
+docker run --rm -p 8888:8888 -e APP_MODE=colab -e JUPYTER_TOKEN=fiap \
+  -v "$PWD:/app" cancer-mama
+
+# Comando avulso (ex.: testes ou geração de artefatos) — executa "$@" direto
+docker run --rm cancer-mama pytest -q
+docker run --rm cancer-mama python scripts/build_artifacts.py --no-nb
 ```
 
-O container executa o notebook do início ao fim via `nbconvert`, gerando as figuras em `reports/figures/`
-e o modelo em `models/`.
+Ou via Compose (sobe API + Prometheus, ou Jupyter):
+
+```bash
+docker compose up --build            # api + prometheus  (http://localhost:8000, :9090)
+docker compose up --build jupyter    # JupyterLab        (http://localhost:8888, token: fiap)
+docker compose run --rm api pytest -q
+```
+
+O modo API serve a API FastAPI via `uvicorn`; o modo Jupyter/Colab serve os notebooks. As figuras vão
+para `reports/figures/` e o modelo para `models/` (montados como volumes).
 
 ## Resultados
 
@@ -139,7 +178,6 @@ jupyter nbconvert --to notebook --execute notebooks/02_extra.ipynb --output 02_e
 
 > **Nota**: o treino de CNN é pesado. Recomenda-se **Google Colab com GPU** para rodar em tempo
 > razoável. Localmente (CPU) funciona, porém mais lento.
-
 ## Integrantes
 
 Bianca Maciel (RM376200) · Eduardo O. Charrone (RM377641) · Guilherme Mendes Alburquerque (RM378723) ·

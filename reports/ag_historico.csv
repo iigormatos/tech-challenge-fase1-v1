@@ -1,0 +1,221 @@
+modelo,experimento,generation,best_fitness,mean_fitness,std_fitness,elapsed_sec,mutation_rate,best_params
+Regressão Logística,Exp 1 (Exploração Rápida),0,0.9574268931273299,0.9281474834261848,0.02871378061113971,3.8354502350002804,0.15,{'C': 0.3363383896644278}
+Regressão Logística,Exp 1 (Exploração Rápida),1,0.9580415550335654,-inf,,5.121197354999822,0.15,{'C': 0.5419987911086316}
+Regressão Logística,Exp 1 (Exploração Rápida),2,0.9580415550335654,-inf,,5.970604866000031,0.15,{'C': 0.5419987911086316}
+Regressão Logística,Exp 1 (Exploração Rápida),3,0.9566373685370363,-inf,,10.43341643399981,0.15,{'C': 0.974979872753932}
+Regressão Logística,Exp 1 (Exploração Rápida),4,0.9582069352184733,-inf,,13.320264185999804,0.15,{'C': 0.8905336246845947}
+Regressão Logística,Exp 1 (Exploração Rápida),5,0.9573018138310802,-inf,,15.87545719300033,0.15,{'C': 0.3344799081605648}
+Regressão Logística,Exp 1 (Exploração Rápida),6,0.9584427192445778,-inf,,19.234293077000075,0.15,{'C': 0.7593631647400106}
+Regressão Logística,Exp 1 (Exploração Rápida),7,0.9584042873228894,-inf,,20.779973149999933,0.15,{'C': 1.3769776500701112}
+Regressão Logística,Exp 1 (Exploração Rápida),8,0.9584042873228894,-inf,,22.086075629000334,0.15,{'C': 1.3769776500701112}
+Regressão Logística,Exp 1 (Exploração Rápida),9,0.9584026797796387,-inf,,24.229314721000264,0.15,{'C': 0.7290362422217427}
+Regressão Logística,Exp 2 (Balanceado),0,0.9574268931273299,0.9290097755410999,0.02776908694577123,2.360758490999615,0.1,{'C': 0.3363383896644278}
+Regressão Logística,Exp 2 (Balanceado),1,0.9574268931273299,-inf,,6.128345288999299,0.1,{'C': 0.3363383896644278}
+Regressão Logística,Exp 2 (Balanceado),2,0.957786535388152,-inf,,7.945105523000166,0.1,{'C': 1.1794611282549952}
+Regressão Logística,Exp 2 (Balanceado),3,0.9581371941367084,-inf,,12.660222564999458,0.1,{'C': 0.9462158863167891}
+Regressão Logística,Exp 2 (Balanceado),4,0.9582149887903281,-inf,,15.493620077999367,0.1,{'C': 1.1249778619666242}
+Regressão Logística,Exp 2 (Balanceado),5,0.9582559081290989,-inf,,19.90391781499966,0.1,{'C': 1.6666225796726937}
+Regressão Logística,Exp 2 (Balanceado),6,0.9583593161756375,-inf,,22.503695782999785,0.1,{'C': 0.9406873950122523}
+Regressão Logística,Exp 2 (Balanceado),7,0.9583993066632828,-inf,,26.391261211999336,0.1,{'C': 1.2658401764109595}
+Regressão Logística,Exp 2 (Balanceado),8,0.9584560339489867,-inf,,30.12983112299935,0.1,{'C': 0.9777946570976099}
+Regressão Logística,Exp 2 (Balanceado),9,0.9584927028006268,-inf,,33.392053057999874,0.1,{'C': 1.0212524848027507}
+Regressão Logística,Exp 2 (Balanceado),10,0.9584927028006268,-inf,,35.77759928700016,0.1,{'C': 1.0212524848027507}
+Regressão Logística,Exp 2 (Balanceado),11,0.9585956428597484,-inf,,40.61810062099994,0.1,{'C': 1.0461186738091532}
+Regressão Logística,Exp 2 (Balanceado),12,0.9585956428597484,-inf,,42.18034844799968,0.1,{'C': 1.0461186738091532}
+Regressão Logística,Exp 2 (Balanceado),13,0.9585956428597484,-inf,,44.31002018599975,0.1,{'C': 1.0461186738091532}
+Regressão Logística,Exp 2 (Balanceado),14,0.9585715070794989,-inf,,45.66031135199955,0.1,{'C': 1.0568707985698644}
+Regressão Logística,Exp 2 (Balanceado),15,0.958629335429879,-inf,,48.39129604199934,0.1,{'C': 1.0596148346221808}
+Regressão Logística,Exp 2 (Balanceado),16,0.958629335429879,-inf,,50.975108585999806,0.1,{'C': 1.0596148346221808}
+Regressão Logística,Exp 2 (Balanceado),17,0.958629335429879,-inf,,54.227721217999715,0.1,{'C': 1.0596148346221808}
+Regressão Logística,Exp 2 (Balanceado),18,0.9586161603992389,-inf,,56.31373616199926,0.1,{'C': 1.2183108159104528}
+Regressão Logística,Exp 2 (Balanceado),19,0.9586161603992389,-inf,,58.4475886780001,0.1,{'C': 1.2183108159104528}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),0,0.9574268931273299,0.9318839761318746,0.026908419046184347,3.4720761879998463,0.25,{'C': 0.3363383896644278}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),1,0.958192920980494,-inf,,7.816002761999698,0.24166666666666667,{'C': 0.37853978530312965}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),2,0.9583215063128994,-inf,,14.96842758999992,0.23333333333333334,{'C': 0.588920993719918}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),3,0.9587959944871711,-inf,,26.2593312049994,0.225,{'C': 1.6931631911362754}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),4,0.95881644285694,-inf,,35.505244519999906,0.21666666666666667,{'C': 1.5666931278935383}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),5,0.95881644285694,-inf,,45.29524909599968,0.20833333333333331,{'C': 1.5666931278935383}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),6,0.9588349865271762,-inf,,55.394700559999364,0.2,{'C': 0.21927388210575208}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),7,0.9588349865271762,-inf,,60.674753915999645,0.19166666666666665,{'C': 0.21927388210575208}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),8,0.9588319580720962,-inf,,67.08142074899934,0.18333333333333335,{'C': 0.5795931776917678}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),9,0.9588113793089972,-inf,,74.5853487609993,0.175,{'C': 0.5414119564037326}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),10,0.9588474886634295,-inf,,80.17337603999931,0.16666666666666666,{'C': 0.3594743785056368}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),11,0.9588318188706706,-inf,,87.11551280999993,0.15833333333333333,{'C': 0.2455854947150723}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),12,0.9588412471514035,-inf,,95.06425816799947,0.15,{'C': 0.34929233741124566}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),13,0.958849537564448,-inf,,101.74309567599994,0.14166666666666666,{'C': 0.34969914828799054}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),14,0.9588608836408368,-inf,,108.08827145399937,0.1333333333333333,{'C': 0.28983545431751506}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),15,0.958810932784413,-inf,,114.23898329699932,0.125,{'C': 0.29456040627808516}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),16,0.9588503168844374,-inf,,120.75683520599978,0.11666666666666667,{'C': 0.3623998071722195}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),17,0.958856437739221,-inf,,125.77532327300014,0.10833333333333331,{'C': 0.3409133842261596}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),18,0.9588350335756597,-inf,,132.31918875700012,0.09999999999999998,{'C': 0.5438843726508996}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),19,0.9588350335756597,-inf,,138.02688068099997,0.09166666666666667,{'C': 0.5438843726508996}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),20,0.9588539757139679,-inf,,144.94976892299928,0.08333333333333331,{'C': 0.3452091142488872}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),21,0.958850983571273,-inf,,152.14500382299957,0.07499999999999998,{'C': 0.5601245342222647}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),22,0.9588546704970928,-inf,,159.58871662899946,0.06666666666666665,{'C': 0.3712983421113049}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),23,0.9588215779816277,-inf,,168.44490662999942,0.05833333333333332,{'C': 0.5253686623393237}
+Regressão Logística,Exp 3 (Alta Diversidade / Mutação Decrescente),24,0.9588215779816277,-inf,,175.19443458600017,0.04999999999999999,{'C': 0.5253686623393237}
+Random Forest,Exp 1 (Exploração Rápida),0,0.9308300951529603,0.919409562692208,0.01268032974538432,45.29347353600042,0.15,"{'n_estimators': 135, 'max_depth': 21, 'min_samples_split': 16, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),1,0.9310191624589872,-inf,,74.24984828300057,0.15,"{'n_estimators': 132, 'max_depth': 24, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),2,0.9310260194913043,-inf,,102.37156746300025,0.15,"{'n_estimators': 132, 'max_depth': 23, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),3,0.9310260194913043,-inf,,135.49338464799985,0.15,"{'n_estimators': 132, 'max_depth': 23, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),4,0.9379091363858759,-inf,,158.04216222000014,0.15,"{'n_estimators': 100, 'max_depth': 24, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),5,0.9379336193240234,-inf,,181.40852989300038,0.15,"{'n_estimators': 100, 'max_depth': 22, 'min_samples_split': 9, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),6,0.9311148025533577,-inf,,204.80350572499992,0.15,"{'n_estimators': 100, 'max_depth': 23, 'min_samples_split': 12, 'min_samples_leaf': 10, 'max_features': 'log2'}"
+Random Forest,Exp 1 (Exploração Rápida),7,0.9310798948562169,-inf,,221.55914266499985,0.15,"{'n_estimators': 100, 'max_depth': 23, 'min_samples_split': 13, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 1 (Exploração Rápida),8,0.9308997691032405,-inf,,242.60238611400018,0.15,"{'n_estimators': 134, 'max_depth': 22, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 1 (Exploração Rápida),9,0.9359192485646516,-inf,,261.09705944100006,0.15,"{'n_estimators': 393, 'max_depth': 21, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),0,0.9308300951529603,0.9171901805484278,0.01166716633939714,55.71089492600004,0.1,"{'n_estimators': 135, 'max_depth': 21, 'min_samples_split': 16, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),1,0.9304058216751429,-inf,,114.1516917050003,0.1,"{'n_estimators': 135, 'max_depth': 22, 'min_samples_split': 16, 'min_samples_leaf': 10, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),2,0.9305128092186352,-inf,,151.2405338839999,0.1,"{'n_estimators': 139, 'max_depth': 22, 'min_samples_split': 16, 'min_samples_leaf': 1, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),3,0.9306048528128196,-inf,,177.71400160300072,0.1,"{'n_estimators': 139, 'max_depth': 22, 'min_samples_split': 16, 'min_samples_leaf': 4, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),4,0.930597175008229,-inf,,211.45794737800043,0.1,"{'n_estimators': 121, 'max_depth': 22, 'min_samples_split': 17, 'min_samples_leaf': 10, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),5,0.9307674750092073,-inf,,239.49978595600078,0.1,"{'n_estimators': 111, 'max_depth': 22, 'min_samples_split': 18, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),6,0.9307323739554646,-inf,,275.66001141000015,0.1,"{'n_estimators': 108, 'max_depth': 22, 'min_samples_split': 17, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),7,0.930522776515822,-inf,,305.57227317100023,0.1,"{'n_estimators': 100, 'max_depth': 24, 'min_samples_split': 19, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),8,0.9307674750092073,-inf,,336.97215197700007,0.1,"{'n_estimators': 111, 'max_depth': 22, 'min_samples_split': 18, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),9,0.9307674750092073,-inf,,362.0515985230004,0.1,"{'n_estimators': 111, 'max_depth': 22, 'min_samples_split': 18, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),10,0.9307674750092073,-inf,,390.0767219570007,0.1,"{'n_estimators': 111, 'max_depth': 22, 'min_samples_split': 18, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),11,0.9306475474286285,-inf,,404.258099957,0.1,"{'n_estimators': 102, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),12,0.9307674750092073,-inf,,430.3431343500006,0.1,"{'n_estimators': 111, 'max_depth': 22, 'min_samples_split': 18, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 2 (Balanceado),13,0.9373049662376245,-inf,,458.0908841930004,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),14,0.9372750439246478,-inf,,470.7394882510007,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 17, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),15,0.9373049662376245,-inf,,488.85595447000014,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),16,0.9373049662376245,-inf,,508.39877836400046,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),17,0.9373049662376245,-inf,,520.5862704580004,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),18,0.9373049662376245,-inf,,533.5900514170007,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 2 (Balanceado),19,0.9373049662376245,-inf,,546.147419674,0.1,"{'n_estimators': 103, 'max_depth': 21, 'min_samples_split': 18, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),0,0.9308300951529603,0.9160190967517579,0.012400809931077032,117.32873312899937,0.25,"{'n_estimators': 135, 'max_depth': 21, 'min_samples_split': 16, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),1,0.9308392491711517,-inf,,254.18203388999973,0.24166666666666667,"{'n_estimators': 101, 'max_depth': 16, 'min_samples_split': 7, 'min_samples_leaf': 4, 'max_features': 'log2'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),2,0.9310570004326908,-inf,,349.8951881439998,0.23333333333333334,"{'n_estimators': 100, 'max_depth': 21, 'min_samples_split': 15, 'min_samples_leaf': 9, 'max_features': 'log2'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),3,0.9309829714956079,-inf,,434.4229053580002,0.225,"{'n_estimators': 100, 'max_depth': 5, 'min_samples_split': 15, 'min_samples_leaf': 9, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),4,0.9376866119346646,-inf,,495.9270566619998,0.21666666666666667,"{'n_estimators': 102, 'max_depth': 23, 'min_samples_split': 8, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),5,0.9377507739491857,-inf,,558.4508828259995,0.20833333333333331,"{'n_estimators': 100, 'max_depth': 20, 'min_samples_split': 7, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),6,0.9381788459814262,-inf,,584.8731715249996,0.2,"{'n_estimators': 100, 'max_depth': 24, 'min_samples_split': 10, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),7,0.9381844930627553,-inf,,613.868368341,0.19166666666666665,"{'n_estimators': 100, 'max_depth': 13, 'min_samples_split': 4, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),8,0.9381844930627553,-inf,,642.0032069700001,0.18333333333333335,"{'n_estimators': 100, 'max_depth': 13, 'min_samples_split': 4, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),9,0.9381717032964874,-inf,,668.6630884349997,0.175,"{'n_estimators': 102, 'max_depth': 18, 'min_samples_split': 8, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),10,0.9381827868187171,-inf,,697.1114883680002,0.16666666666666666,"{'n_estimators': 100, 'max_depth': 18, 'min_samples_split': 13, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),11,0.938189005422877,-inf,,722.8326965959996,0.15833333333333333,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 13, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),12,0.938189005422877,-inf,,744.8905722109994,0.15,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 13, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),13,0.9381843066288006,-inf,,760.2469575710002,0.14166666666666666,"{'n_estimators': 100, 'max_depth': 16, 'min_samples_split': 9, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),14,0.9381843066288006,-inf,,776.4150364649995,0.1333333333333333,"{'n_estimators': 100, 'max_depth': 16, 'min_samples_split': 9, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),15,0.9381843066288006,-inf,,790.0710826999994,0.125,"{'n_estimators': 100, 'max_depth': 16, 'min_samples_split': 9, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),16,0.9381874262057849,-inf,,805.1882427709998,0.11666666666666667,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),17,0.9381881313224009,-inf,,815.7821056490002,0.10833333333333331,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_split': 6, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),18,0.938189005422877,-inf,,825.128772944,0.09999999999999998,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 13, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),19,0.9381874262057849,-inf,,835.5368492649995,0.09166666666666667,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),20,0.9381874262057849,-inf,,845.0255673649999,0.08333333333333331,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),21,0.9381874262057849,-inf,,852.031016803,0.07499999999999998,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),22,0.9381874262057849,-inf,,854.3068509759996,0.06666666666666665,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),23,0.9381874262057849,-inf,,855.6905714939994,0.05833333333333332,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+Random Forest,Exp 3 (Alta Diversidade / Mutação Decrescente),24,0.9381874262057849,-inf,,856.4903260820001,0.04999999999999999,"{'n_estimators': 100, 'max_depth': 15, 'min_samples_split': 2, 'min_samples_leaf': 10, 'max_features': 'sqrt'}"
+SVM (RBF),Exp 1 (Exploração Rápida),0,0.9407884880176239,0.7887112795048639,0.262627035432279,1.8338584889997946,0.15,"{'C': 3.976836636889611, 'gamma': 0.0530526892204737}"
+SVM (RBF),Exp 1 (Exploração Rápida),1,0.9480967258437335,-inf,,3.214936014000159,0.15,"{'C': 3.976836636889611, 'gamma': 0.03262342969643309}"
+SVM (RBF),Exp 1 (Exploração Rápida),2,0.9525956633585423,-inf,,4.680158392000521,0.15,"{'C': 0.13846350462667223, 'gamma': 0.06696896191230467}"
+SVM (RBF),Exp 1 (Exploração Rápida),3,0.9551335368573768,-inf,,6.236279331000333,0.15,"{'C': 4.213310422532336, 'gamma': 0.015534139295733568}"
+SVM (RBF),Exp 1 (Exploração Rápida),4,0.9554932441239163,-inf,,7.986536620000152,0.15,"{'C': 4.213310422532336, 'gamma': 0.015593366774210346}"
+SVM (RBF),Exp 1 (Exploração Rápida),5,0.9489283476172767,-inf,,9.06615859700014,0.15,"{'C': 10.382778622088388, 'gamma': 0.04016072465542618}"
+SVM (RBF),Exp 1 (Exploração Rápida),6,0.9567264646720584,-inf,,10.243038524999974,0.15,"{'C': 5.884449906453913, 'gamma': 0.015708007803658556}"
+SVM (RBF),Exp 1 (Exploração Rápida),7,0.9496608240282833,-inf,,11.084971395000139,0.15,"{'C': 1.3948959685708857, 'gamma': 0.011984596983790213}"
+SVM (RBF),Exp 1 (Exploração Rápida),8,0.949425733481014,-inf,,12.339857310000298,0.15,"{'C': 6.35478817352158, 'gamma': 0.0199206215230867}"
+SVM (RBF),Exp 1 (Exploração Rápida),9,0.949425733481014,-inf,,12.809425314000691,0.15,"{'C': 6.35478817352158, 'gamma': 0.0199206215230867}"
+SVM (RBF),Exp 2 (Balanceado),0,0.9483369558059165,0.7246508787673438,0.3364010725303578,2.13579307999953,0.1,"{'C': 0.32669125467494525, 'gamma': 0.05757091823742465}"
+SVM (RBF),Exp 2 (Balanceado),1,0.9569687950229814,-inf,,4.316680969999652,0.1,"{'C': 9.806610910792912, 'gamma': 0.0071613036718896385}"
+SVM (RBF),Exp 2 (Balanceado),2,0.9507795910552475,-inf,,6.907081675999507,0.1,"{'C': 0.24437187233497246, 'gamma': 0.07791417403777529}"
+SVM (RBF),Exp 2 (Balanceado),3,0.9526051820056161,-inf,,10.250819244999548,0.1,"{'C': 0.27010565515013785, 'gamma': 0.05239592797294191}"
+SVM (RBF),Exp 2 (Balanceado),4,0.9613614666930581,-inf,,12.605747145999885,0.1,"{'C': 0.35204340863819905, 'gamma': 0.08893974206575511}"
+SVM (RBF),Exp 2 (Balanceado),5,0.955072941804826,-inf,,15.284166249000009,0.1,"{'C': 0.2118305496973426, 'gamma': 0.04205999488945275}"
+SVM (RBF),Exp 2 (Balanceado),6,0.9550418180412935,-inf,,17.553725973999462,0.1,"{'C': 0.3193580110676706, 'gamma': 0.0749269559886733}"
+SVM (RBF),Exp 2 (Balanceado),7,0.9558982769555184,-inf,,20.30674094599999,0.1,"{'C': 1.9099715530350365, 'gamma': 0.034305429159067646}"
+SVM (RBF),Exp 2 (Balanceado),8,0.9567628761704646,-inf,,22.42494456699933,0.1,"{'C': 9.278732706058047, 'gamma': 0.004729683151061311}"
+SVM (RBF),Exp 2 (Balanceado),9,0.9569324433091332,-inf,,24.204392645999178,0.1,"{'C': 13.304585524481903, 'gamma': 0.007207097300140686}"
+SVM (RBF),Exp 2 (Balanceado),10,0.9569266569064436,-inf,,26.21856823500002,0.1,"{'C': 4.899951784614082, 'gamma': 0.014518168540835546}"
+SVM (RBF),Exp 2 (Balanceado),11,0.9568381485677655,-inf,,28.078260032999424,0.1,"{'C': 5.829138999886245, 'gamma': 0.01484429548572165}"
+SVM (RBF),Exp 2 (Balanceado),12,0.9569207684914306,-inf,,30.137430704999133,0.1,"{'C': 5.380198770117817, 'gamma': 0.012259874327054778}"
+SVM (RBF),Exp 2 (Balanceado),13,0.9569207684914306,-inf,,32.30701814999975,0.1,"{'C': 5.380198770117817, 'gamma': 0.012259874327054778}"
+SVM (RBF),Exp 2 (Balanceado),14,0.9568416461079432,-inf,,34.526528972999586,0.1,"{'C': 5.782862585013824, 'gamma': 0.012259874327054778}"
+SVM (RBF),Exp 2 (Balanceado),15,0.9627827052942516,-inf,,36.28760879099991,0.1,"{'C': 5.969768672264297, 'gamma': 0.016712682688787214}"
+SVM (RBF),Exp 2 (Balanceado),16,0.9622019069641208,-inf,,38.72914361199946,0.1,"{'C': 6.042758063659085, 'gamma': 0.017510732867415144}"
+SVM (RBF),Exp 2 (Balanceado),17,0.9567683688682137,-inf,,41.01088938599969,0.1,"{'C': 5.325947735489377, 'gamma': 0.01280661496949315}"
+SVM (RBF),Exp 2 (Balanceado),18,0.9567944093044862,-inf,,43.81807160699918,0.1,"{'C': 5.325947735489377, 'gamma': 0.011366850224854227}"
+SVM (RBF),Exp 2 (Balanceado),19,0.9568426472376399,-inf,,46.138543313999435,0.1,"{'C': 5.086281514843803, 'gamma': 0.012425095960532128}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),0,0.9560989081764957,0.6911796074999209,0.3664633494136087,3.131854924000436,0.25,"{'C': 32.023626061643675, 'gamma': 0.0037444617965828987}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),1,0.9568962757929153,-inf,,7.827502744999947,0.24166666666666667,"{'C': 28.72185242470833, 'gamma': 0.004819175314288577}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),2,0.9558865371114033,-inf,,12.697236201000123,0.23333333333333334,"{'C': 3.765356512461098, 'gamma': 0.018477445841732595}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),3,0.9639410487447373,-inf,,16.969384080000054,0.225,"{'C': 43.31877762228414, 'gamma': 0.0017702990046192316}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),4,0.9507037682714402,-inf,,20.909819663000235,0.21666666666666667,"{'C': 45.84301066803689, 'gamma': 0.0035859001147987256}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),5,0.9569000744790067,-inf,,24.611397818000114,0.20833333333333331,"{'C': 8.467542292217912, 'gamma': 0.02568792956387897}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),6,0.9568705856077959,-inf,,28.61175807299969,0.2,"{'C': 7.2125238923483215, 'gamma': 0.026520791782985907}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),7,0.9641832329718844,-inf,,32.75718469700041,0.19166666666666665,"{'C': 59.51582850058227, 'gamma': 0.0013564564368211151}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),8,0.9574370667346438,-inf,,37.135858669999834,0.18333333333333335,"{'C': 25.179220283288608, 'gamma': 0.00362219751356344}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),9,0.9574370667346438,-inf,,41.246218396000586,0.175,"{'C': 25.179220283288608, 'gamma': 0.00362219751356344}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),10,0.9574550992370173,-inf,,45.21654751799997,0.16666666666666666,"{'C': 25.726810801834652, 'gamma': 0.004489211281843496}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),11,0.9643581940279342,-inf,,48.62992209799995,0.15833333333333333,"{'C': 49.78268337029013, 'gamma': 0.001582749534670433}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),12,0.9573928412107241,-inf,,52.538684838000336,0.15,"{'C': 7.65064708947271, 'gamma': 0.007983442321052633}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),13,0.9573921873965473,-inf,,56.065035886999794,0.14166666666666666,"{'C': 26.12368678488826, 'gamma': 0.004640249795998494}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),14,0.9575876159280947,-inf,,59.740152778000265,0.1333333333333333,"{'C': 30.12671960891451, 'gamma': 0.0038632984913167154}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),15,0.9575073943468972,-inf,,63.12894478199996,0.125,"{'C': 28.165905605544584, 'gamma': 0.0038632984913167154}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),16,0.9574401034595234,-inf,,66.94854471200051,0.11666666666666667,"{'C': 7.370583346418411, 'gamma': 0.00904444782983065}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),17,0.9575168078817946,-inf,,70.18666652000047,0.10833333333333331,"{'C': 16.056233728678528, 'gamma': 0.00553401800615589}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),18,0.9574795672955273,-inf,,73.38004016300056,0.09999999999999998,"{'C': 26.090164376741757, 'gamma': 0.0029873615318643148}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),19,0.9574925692673522,-inf,,76.42512557000009,0.09166666666666667,"{'C': 18.027767022766774, 'gamma': 0.003920157754067753}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),20,0.9574795672955273,-inf,,79.9790757540004,0.08333333333333331,"{'C': 26.090164376741757, 'gamma': 0.0029873615318643148}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),21,0.9637201977064968,-inf,,83.56114546800018,0.07499999999999998,"{'C': 58.35742500340103, 'gamma': 0.001148458934028943}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),22,0.9574986952191643,-inf,,86.6924665710003,0.06666666666666665,"{'C': 16.64295258318869, 'gamma': 0.0039889553521614465}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),23,0.9574986952191643,-inf,,90.23290266700042,0.05833333333333332,"{'C': 16.64295258318869, 'gamma': 0.0039889553521614465}"
+SVM (RBF),Exp 3 (Alta Diversidade / Mutação Decrescente),24,0.9575100292590559,-inf,,93.32384684899989,0.04999999999999999,"{'C': 29.186666850805015, 'gamma': 0.004580107640910897}"
+KNN,Exp 1 (Exploração Rápida),0,0.9165269604021453,0.8927584298106962,0.01690226148118377,0.6513864420003301,0.15,"{'n_neighbors': 5, 'weights': 'distance', 'p': 1}"
+KNN,Exp 1 (Exploração Rápida),1,0.9165269604021453,-inf,,0.9887955189997228,0.15,"{'n_neighbors': 5, 'weights': 'distance', 'p': 1}"
+KNN,Exp 1 (Exploração Rápida),2,0.9159786043369663,-inf,,1.5450917779999145,0.15,"{'n_neighbors': 6, 'weights': 'distance', 'p': 1}"
+KNN,Exp 1 (Exploração Rápida),3,0.9175437026023691,-inf,,1.89030157399975,0.15,"{'n_neighbors': 7, 'weights': 'distance', 'p': 2}"
+KNN,Exp 1 (Exploração Rápida),4,0.9244746674243727,-inf,,2.096371610999995,0.15,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 1 (Exploração Rápida),5,0.9150574712643678,-inf,,2.096706590999929,0.15,"{'n_neighbors': 7, 'weights': 'uniform', 'p': 2}"
+KNN,Exp 1 (Exploração Rápida),6,0.9244746674243727,-inf,,2.1683069849996173,0.15,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 1 (Exploração Rápida),7,0.9175437026023691,-inf,,2.2431405970000924,0.15,"{'n_neighbors': 7, 'weights': 'distance', 'p': 2}"
+KNN,Exp 1 (Exploração Rápida),8,0.9244746674243727,-inf,,2.30948379199981,0.15,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 1 (Exploração Rápida),9,0.9244746674243727,-inf,,2.3097793409997394,0.15,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),0,0.9167956378885799,0.8922177637339863,0.018244277953137888,0.6820174880003833,0.1,"{'n_neighbors': 8, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),1,0.9175437026023691,-inf,,1.1967587019998973,0.1,"{'n_neighbors': 7, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),2,0.9244746674243727,-inf,,1.3638166070004445,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),3,0.9244746674243727,-inf,,1.4455750389997775,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),4,0.9167956378885799,-inf,,1.4533806199997343,0.1,"{'n_neighbors': 8, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),5,0.9244746674243727,-inf,,1.4538854539996464,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),6,0.9244746674243727,-inf,,1.462572370000089,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),7,0.9244746674243727,-inf,,1.4631020469996656,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),8,0.9244746674243727,-inf,,1.4718795799999498,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),9,0.9244746674243727,-inf,,1.472371521000241,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),10,0.9244746674243727,-inf,,1.4731219570003304,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),11,0.9244746674243727,-inf,,1.47367917199972,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),12,0.9244746674243727,-inf,,1.4744211160004852,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),13,0.9244746674243727,-inf,,1.4748908660003508,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),14,0.9244746674243727,-inf,,1.4753962229997342,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),15,0.9244746674243727,-inf,,1.4760886040003243,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),16,0.9244746674243727,-inf,,1.4765352880003775,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),17,0.9244746674243727,-inf,,1.4769588130002376,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),18,0.9244746674243727,-inf,,1.4773906520003948,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 2 (Balanceado),19,0.9244746674243727,-inf,,1.4778627539999434,0.1,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),0,0.9167956378885799,0.8922424843793225,0.01569842076075969,0.8500285769996481,0.25,"{'n_neighbors': 8, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),1,0.9175437026023691,-inf,,1.4392852679993666,0.24166666666666667,"{'n_neighbors': 7, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),2,0.9175437026023691,-inf,,1.5385611399997288,0.23333333333333334,"{'n_neighbors': 7, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),3,0.9244746674243727,-inf,,1.783570707999388,0.225,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),4,0.9244746674243727,-inf,,1.8524157379997632,0.21666666666666667,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),5,0.9244746674243727,-inf,,1.863628002999576,0.20833333333333331,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),6,0.9244746674243727,-inf,,1.8645191259993226,0.2,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),7,0.9244746674243727,-inf,,1.865406362999238,0.19166666666666665,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),8,0.9244746674243727,-inf,,1.8661521739995806,0.18333333333333335,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),9,0.9244746674243727,-inf,,1.866965753999466,0.175,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),10,0.9244746674243727,-inf,,1.8677244799991968,0.16666666666666666,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),11,0.9244746674243727,-inf,,1.8684386400000221,0.15833333333333333,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),12,0.9244746674243727,-inf,,1.8692809809999744,0.15,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),13,0.9244746674243727,-inf,,1.8700509969994528,0.14166666666666666,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),14,0.9244746674243727,-inf,,1.8708123129999876,0.1333333333333333,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),15,0.9244746674243727,-inf,,1.871521808999205,0.125,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),16,0.9244746674243727,-inf,,1.8722695489996113,0.11666666666666667,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),17,0.9244746674243727,-inf,,1.8730931699992652,0.10833333333333331,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),18,0.9244746674243727,-inf,,1.8738666219996958,0.09999999999999998,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),19,0.9244746674243727,-inf,,1.8746615439995367,0.09166666666666667,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),20,0.9244746674243727,-inf,,1.875447186999736,0.08333333333333331,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),21,0.9244746674243727,-inf,,1.8761787919993367,0.07499999999999998,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),22,0.9244746674243727,-inf,,1.8770036099995195,0.06666666666666665,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),23,0.9244746674243727,-inf,,1.8799117019998448,0.05833333333333332,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"
+KNN,Exp 3 (Alta Diversidade / Mutação Decrescente),24,0.9244746674243727,-inf,,1.8810852549995616,0.04999999999999999,"{'n_neighbors': 9, 'weights': 'distance', 'p': 2}"

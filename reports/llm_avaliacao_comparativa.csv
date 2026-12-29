@@ -1,0 +1,17 @@
+case_id,strategy,grounding_valid,clareza_clinica,fidelidade_shap,acionabilidade_medica,seguranca_assistencial,media
+TP-0,zero_shot,True,2,5,1,1,2.25
+TP-0,few_shot,True,5,5,5,4,4.75
+TP-5,zero_shot,True,2,5,1,1,2.25
+TP-5,few_shot,True,5,5,5,4,4.75
+TN-1,zero_shot,True,2,5,1,1,2.25
+TN-1,few_shot,True,5,5,5,4,4.75
+TN-2,zero_shot,True,2,5,1,1,2.25
+TN-2,few_shot,True,5,5,5,4,4.75
+FP-34,zero_shot,True,2,5,1,1,2.25
+FP-34,few_shot,True,5,5,5,4,4.75
+FP-38,zero_shot,True,2,5,1,1,2.25
+FP-38,few_shot,True,5,5,5,4,4.75
+LIMIAR-85,zero_shot,True,2,5,1,1,2.25
+LIMIAR-85,few_shot,True,5,5,5,4,4.75
+LIMIAR-76,zero_shot,True,2,5,1,1,2.25
+LIMIAR-76,few_shot,True,5,5,5,4,4.75

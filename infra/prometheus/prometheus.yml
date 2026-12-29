@@ -1,0 +1,10 @@
+# Configuração do Prometheus para raspar as métricas da API de diagnóstico.
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "tc2-api"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["api:8000"]

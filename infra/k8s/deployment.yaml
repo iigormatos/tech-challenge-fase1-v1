@@ -1,0 +1,68 @@
+# Deployment da API de diagnóstico com requests/limits e probes de saúde.
+# Aplique com: kubectl apply -f infra/k8s/
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tc2-api
+  labels:
+    app: tc2-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: tc2-api
+  template:
+    metadata:
+      labels:
+        app: tc2-api
+    spec:
+      containers:
+        - name: api
+          image: tech-challenge-fase2-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+              name: http
+          env:
+            - name: LLM_PROVIDER
+              value: "mock"
+          # Recursos para o HPA escalar com base em CPU/memória.
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1Gi"
+          # Probes de saúde (liveness/readiness) no endpoint /health.
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 20
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 3
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: tc2-api
+  labels:
+    app: tc2-api
+spec:
+  selector:
+    app: tc2-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+  type: ClusterIP

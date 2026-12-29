@@ -1,0 +1,9 @@
+Modelo,Conjunto,Recall maligno,IC recall (Wilson),Precision,F1,Especificidade,ROC-AUC,PR-AUC,FN,Abordagem
+Regressão Logística,Teste,1.0,"[0.89, 1.00]",0.8,0.889,0.852,0.999,0.998,0,Original (Fase 1 - GridSearchCV)
+Regressão Logística,Teste,1.0,"[0.89, 1.00]",0.842,0.914,0.889,0.999,0.999,0,"Otimizado (Fase 2 - AG, Exp 3 (Alta Diversidade / Mutação Decrescente))"
+Random Forest,Teste,1.0,"[0.89, 1.00]",0.914,0.955,0.944,1.0,1.0,0,Original (Fase 1 - GridSearchCV)
+Random Forest,Teste,1.0,"[0.89, 1.00]",0.97,0.985,0.981,0.999,0.999,0,"Otimizado (Fase 2 - AG, Exp 3 (Alta Diversidade / Mutação Decrescente))"
+SVM (RBF),Teste,1.0,"[0.89, 1.00]",0.821,0.901,0.87,1.0,1.0,0,Original (Fase 1 - GridSearchCV)
+SVM (RBF),Teste,1.0,"[0.89, 1.00]",0.8,0.889,0.852,1.0,1.0,0,"Otimizado (Fase 2 - AG, Exp 3 (Alta Diversidade / Mutação Decrescente))"
+KNN,Teste,0.938,"[0.80, 0.98]",1.0,0.968,1.0,0.997,0.99,2,Original (Fase 1 - GridSearchCV)
+KNN,Teste,1.0,"[0.89, 1.00]",0.97,0.985,0.981,0.999,0.999,0,"Otimizado (Fase 2 - AG, Exp 1 (Exploração Rápida))"
